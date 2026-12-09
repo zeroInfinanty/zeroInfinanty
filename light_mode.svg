@@ -45,7 +45,7 @@ text, tspan { white-space: pre; }
 <text x="385" y="34" fill="#24292f">
 <tspan x="385" y="34">zero@zeroInfinanty <tspan class="cc">-------------------------------------------</tspan></tspan>
 <tspan x="385" y="53" class="cc">. </tspan><tspan class="key">OS:</tspan><tspan class="cc"> .................................................. </tspan><tspan class="value">macOS</tspan>
-<tspan x="385" y="72" class="cc">. </tspan><tspan class="key">Uptime:</tspan><tspan class="cc" id="uptime_dots"> ......................... </tspan><tspan class="value" id="uptime_data">4 years, 11 months, 2 days</tspan>
+<tspan x="385" y="72" class="cc">. </tspan><tspan class="key">Uptime:</tspan><tspan class="cc" id="uptime_dots"> ......................... </tspan><tspan class="value" id="uptime_data">4 years, 11 months, 3 days</tspan>
 <tspan x="385" y="91" class="cc">. </tspan><tspan class="key">Host:</tspan><tspan class="cc"> ....................................... </tspan><tspan class="value">Taiwan (UTC+8)</tspan>
 <tspan x="385" y="110" class="cc">. </tspan><tspan class="key">Kernel:</tspan><tspan class="cc"> .................................. </tspan><tspan class="value">Software Engineer</tspan>
 <tspan x="385" y="129" class="cc">. </tspan><tspan class="key">IDE:</tspan><tspan class="cc"> .................................. </tspan><tspan class="value">VS Code, Antigravity</tspan>
